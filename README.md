@@ -1,18 +1,27 @@
-# Hi, I am G Lay.👀
+# Hi, I'm G Lay. 👋
 
-## About
+## About Me
 
-Mainly Focused on building software ,managing problem solving, and scalable backend systems.
+Computer Science student focused on software engineering,
+scalable backend systems, and solving real-world problems
+through technology.
 
-My background combines computer science, UI/UX design, and DevOps thinking — allowing me to design and ship complete products from concept to deployment.
+My background combines software development, UI/UX design,
+and DevOps principles, enabling me to build complete
+products from concept to deployment.
 
-## Philosophy
+I value clean architecture, maintainable code, and
+purposeful design.
+
+## Engineering Philosophy
 
 - Simplicity over complexity
 - Systems over shortcuts
+- Architecture over temporary fixes
 - Long-term thinking over trends
 - Quality over quantity
-- Problem Solving
+- Problems before solutions
+
 ---
 
 <p align="center">
